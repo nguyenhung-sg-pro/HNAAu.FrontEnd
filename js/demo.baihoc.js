@@ -1,20 +1,10 @@
-"use strict";
+// const seartInputRaw = "        nv123  ";
+// const normalizeCode = seartInputRaw.trim().toUpperCase();
+// console.log("Mã tiêu chuẩn của nhân viên là:", normalizeCode);
 
-let STORAGE_KEY1 = "EMPLOYEES DATA";
 
-function validateEmployeeInput(maNV, soDienThoai) {
-    let isValid = true;
-    debugger;
-    // Kiểm tra số điện thoại nhập vào
-    if (soDienThoai.length < 10) {
-        const message = "Số điện thoại không hợp lệ! Vui lòng thử lại!";
-        console.log(message);
-        isValid = false;
-    }
-    //console.log(message);
-    console.log(`[${STORAGE_KEY}] Kiểm tra mã ${maNV} : ${isValid}`);
+const strEmail = "nguyendong@gmailcom";
+const hasAtSign = strEmail.includes("@");
+const hasDot = strEmail.indexOf(".", strEmail.indexOf("@")) !== -1;
 
-    return isValid;
-}
-
-validateEmployeeInput("002", "0919516189");
+console.log("Email có '@' và dấu '.' sau @", hasAtSign && hasDot);
