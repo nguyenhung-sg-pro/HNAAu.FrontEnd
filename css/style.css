@@ -26,6 +26,21 @@ body {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
+/* Hàng kết nối file CSV */
+.csv-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.csv-status {
+    color: #fff;
+    font-size: 14px;
+    font-style: italic;
+}
+
 /* Hàng tìm kiếm & nút chức năng */
 .top-bar {
     display: flex;
