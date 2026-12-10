@@ -1,4 +1,5 @@
 // 1. Nhấn button "Lưu thông tin"
+debugger;
 document.getElementById("addEmployeeForm").addEventListener("submit", async (e) => {
     e.preventDefault();
 
